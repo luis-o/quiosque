@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Declares Device Administration policies used by KioskDeviceAdminReceiver.
+    Referenced from the manifest via android:resource="@xml/device_admin".
+-->
+<device-admin>
+    <uses-policies>
+        <!-- Allows the admin to lock the screen -->
+        <force-lock />
+        <!-- Allows the admin to wipe the device -->
+        <wipe-data />
+        <!-- Allows setting the screen lock to none (required for hands-free kiosk) -->
+        <reset-password />
+    </uses-policies>
+</device-admin>

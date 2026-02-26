@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiosque</string>
+    <string name="device_admin_label">Quiosque Device Admin</string>
+    <string name="device_admin_description">Required for kiosk lock-down. Do not disable.</string>
+
+    <string name="status_starting">Starting application…</string>
+    <string name="status_running">Application running</string>
+    <string name="status_app_missing">Application not found:\n%1$s\n\nRetrying…</string>
+
+    <string name="btn_launch">Launch App</string>
+    <string name="btn_relaunch">Relaunch App</string>
+</resources>
